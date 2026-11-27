@@ -12,7 +12,7 @@ function App() {
     <main className="font-bodyFont w-full h-auto bg-bodyColor text-lightText">
       <Navbar />
       <div className="px-4">
-        <div className="max-w-screen-xl mx-auto ">
+        <div className=" max-w-screen-xl mx-auto ">
           <Banner />
           <Feature />
           <Projects />
